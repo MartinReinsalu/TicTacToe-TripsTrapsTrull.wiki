@@ -1,4 +1,5 @@
 **Quick overview**
+
 Classic Tic-Tac-Toe game. User - "X", Opponent "O". 2-dimensional tic-tac-toe on a 3×3 board. If one player gets a row of three "X" or three "O", wins the game. Otherwise, when all the 9 zones are occupied and nobody didn't get a row, the result is a Draw.
 
 Google Chrome, Mozilla Firefox and Microsoft Edge are the only supporting browsers (Internet Explorer issue known). When the game is launched, the User sees "Alusta mängu" button and white stripes on the specific background.
